@@ -1,13 +1,13 @@
 {
-  "fetchedAt": "03 Dec 2026 12:46 UTC",
-  "fetchedAtIST": "03 Dec 2026 (IST \u2248 UTC+5:30)",
+  "fetchedAt": "04 Dec 2026 19:20 UTC",
+  "fetchedAtIST": "04 Dec 2026 (IST \u2248 UTC+5:30)",
   "indices": {
     "Nifty 50": {
       "price": 25648.5,
       "changePct": -0.08,
       "ema21": 25184.6,
       "ema50": 24445.66,
-      "ema200": 24271.28,
+      "ema200": 24275.4,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -16,8 +16,8 @@
       "price": 63275.7,
       "changePct": -0.8,
       "ema21": 61679.56,
-      "ema50": 59324.88,
-      "ema200": 57686.07,
+      "ema50": 59324.87,
+      "ema200": 57680.93,
       "status21": "above",
       "status50": "above",
       "status200": "above"
@@ -28,8 +28,8 @@
       "price": 32296.95,
       "changePct": -0.77,
       "ema21": 32213.31,
-      "ema50": 31439.84,
-      "ema200": 31366.07,
+      "ema50": 31439.87,
+      "ema200": 31412.24,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -39,7 +39,7 @@
       "changePct": -0.25,
       "ema21": 27855.62,
       "ema50": 27328.56,
-      "ema200": 27141.92,
+      "ema200": 27149.66,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -49,7 +49,7 @@
       "changePct": 0.94,
       "ema21": 28580.43,
       "ema50": 27669.53,
-      "ema200": 25706.36,
+      "ema200": 25710.82,
       "status21": "above",
       "status50": "above",
       "status200": "above"
@@ -58,8 +58,8 @@
       "price": 48801.15,
       "changePct": -0.22,
       "ema21": 47940.95,
-      "ema50": 46905.1,
-      "ema200": 48376.86,
+      "ema50": 46905.11,
+      "ema200": 48399.54,
       "status21": "near",
       "status50": "above",
       "status200": "near"
@@ -69,7 +69,7 @@
       "changePct": -0.61,
       "ema21": 12082.62,
       "ema50": 12279.85,
-      "ema200": 12284.69,
+      "ema200": 12285.23,
       "status21": "below",
       "status50": "below",
       "status200": "below"
@@ -79,7 +79,7 @@
       "changePct": -0.51,
       "ema21": 925.66,
       "ema50": 892.22,
-      "ema200": 858.28,
+      "ema200": 858.7,
       "status21": "above",
       "status50": "above",
       "status200": "above"
@@ -89,7 +89,7 @@
       "changePct": 0.33,
       "ema21": 36967.4,
       "ema50": 36946.61,
-      "ema200": 37337.45,
+      "ema200": 37327.09,
       "status21": "near",
       "status50": "near",
       "status200": "near"
@@ -99,7 +99,7 @@
       "changePct": -1.76,
       "ema21": 9282.72,
       "ema50": 8886.07,
-      "ema200": 8578.7,
+      "ema200": 8579.0,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -109,7 +109,7 @@
       "changePct": 0.18,
       "ema21": 9432.25,
       "ema50": 9251.96,
-      "ema200": 9241.22,
+      "ema200": 9240.49,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -117,24 +117,24 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3773.4,
-      "changePct": 2.55,
-      "ema21": 3776.95,
-      "ema50": 3951.88,
-      "ema200": 4250.59,
+      "price": 3808.5,
+      "changePct": 1.0,
+      "ema21": 3779.61,
+      "ema50": 3946.16,
+      "ema200": 4247.01,
       "status21": "near",
       "status50": "below",
       "status200": "below"
     },
     "Crude Oil": {
-      "price": 85.69,
-      "changePct": -1.49,
-      "ema21": 86.75,
-      "ema50": 89.43,
-      "ema200": 85.38,
-      "status21": "near",
+      "price": 83.24,
+      "changePct": -1.33,
+      "ema21": 86.32,
+      "ema50": 89.14,
+      "ema200": 85.4,
+      "status21": "below",
       "status50": "below",
-      "status200": "near"
+      "status200": "below"
     }
   },
   "watchlist": [
@@ -143,7 +143,7 @@
       "changePct": -0.99,
       "ema21": 1337.72,
       "ema50": 1299.91,
-      "ema200": 1327.29,
+      "ema200": 1327.01,
       "status21": "near",
       "status50": "above",
       "status200": "near",
@@ -159,7 +159,7 @@
       "changePct": 0.45,
       "ema21": 819.31,
       "ema50": 778.32,
-      "ema200": 789.38,
+      "ema200": 789.1,
       "status21": "above",
       "status50": "above",
       "status200": "above",
