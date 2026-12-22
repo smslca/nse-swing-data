@@ -1,23 +1,23 @@
 {
-  "fetchedAt": "21 Dec 2026 19:53 UTC",
-  "fetchedAtIST": "21 Dec 2026 (IST \u2248 UTC+5:30)",
+  "fetchedAt": "22 Dec 2026 17:38 UTC",
+  "fetchedAtIST": "22 Dec 2026 (IST \u2248 UTC+5:30)",
   "indices": {
     "Nifty 50": {
-      "price": 25728.55,
-      "changePct": 0.27,
-      "ema21": 25588.51,
-      "ema50": 24933.6,
-      "ema200": 24449.48,
+      "price": 25465.2,
+      "changePct": -0.38,
+      "ema21": 25575.16,
+      "ema50": 24978.14,
+      "ema200": 24470.55,
       "status21": "near",
-      "status50": "above",
+      "status50": "near",
       "status200": "above"
     },
     "Bank Nifty": {
-      "price": 63909.6,
-      "changePct": 0.52,
-      "ema21": 63176.7,
-      "ema50": 60995.98,
-      "ema200": 58345.2,
+      "price": 62739.0,
+      "changePct": -0.27,
+      "ema21": 63114.62,
+      "ema50": 61136.34,
+      "ema200": 58433.86,
       "status21": "near",
       "status50": "above",
       "status200": "above"
@@ -25,91 +25,91 @@
   },
   "sectors": {
     "IT": {
-      "price": 32692.7,
-      "changePct": 1.35,
-      "ema21": 33115.93,
-      "ema50": 32247.59,
-      "ema200": 31755.58,
+      "price": 32772.1,
+      "changePct": 0.09,
+      "ema21": 33053.75,
+      "ema50": 32286.78,
+      "ema200": 31775.41,
       "status21": "near",
       "status50": "near",
       "status200": "above"
     },
     "Auto": {
-      "price": 28396.55,
-      "changePct": -0.14,
-      "ema21": 28249.82,
-      "ema50": 27724.28,
-      "ema200": 27297.47,
+      "price": 28111.3,
+      "changePct": -0.46,
+      "ema21": 28236.62,
+      "ema50": 27758.98,
+      "ema200": 27314.88,
       "status21": "near",
-      "status50": "above",
+      "status50": "near",
       "status200": "above"
     },
     "Pharma": {
-      "price": 31693.9,
-      "changePct": 1.48,
-      "ema21": 29990.42,
-      "ema50": 28737.36,
-      "ema200": 26222.52,
+      "price": 31460.85,
+      "changePct": 0.75,
+      "ema21": 30226.33,
+      "ema50": 28937.99,
+      "ema200": 26323.95,
       "status21": "above",
       "status50": "above",
       "status200": "above"
     },
     "FMCG": {
-      "price": 49103.9,
-      "changePct": 0.45,
-      "ema21": 48648.16,
-      "ema50": 47674.21,
-      "ema200": 48463.0,
-      "status21": "near",
-      "status50": "above",
-      "status200": "near"
-    },
-    "Metal": {
-      "price": 11638.2,
-      "changePct": 0.41,
-      "ema21": 11847.04,
-      "ema50": 12087.49,
-      "ema200": 12263.56,
-      "status21": "near",
-      "status50": "below",
-      "status200": "below"
-    },
-    "Realty": {
-      "price": 929.7,
-      "changePct": -1.83,
-      "ema21": 938.77,
-      "ema50": 911.42,
-      "ema200": 867.52,
-      "status21": "near",
-      "status50": "above",
-      "status200": "above"
-    },
-    "Energy": {
-      "price": 36566.4,
-      "changePct": 0.31,
-      "ema21": 36755.7,
-      "ema50": 36853.41,
-      "ema200": 37268.35,
+      "price": 48290.85,
+      "changePct": -0.55,
+      "ema21": 48608.12,
+      "ema50": 47731.64,
+      "ema200": 48462.21,
       "status21": "near",
       "status50": "near",
       "status200": "near"
     },
-    "PSU Bank": {
-      "price": 9575.1,
-      "changePct": 3.13,
-      "ema21": 9471.52,
-      "ema50": 9137.87,
-      "ema200": 8696.18,
+    "Metal": {
+      "price": 11417.95,
+      "changePct": -0.28,
+      "ema21": 11775.24,
+      "ema50": 12037.23,
+      "ema200": 12247.14,
+      "status21": "below",
+      "status50": "below",
+      "status200": "below"
+    },
+    "Realty": {
+      "price": 924.45,
+      "changePct": -0.5,
+      "ema21": 936.66,
+      "ema50": 912.59,
+      "ema200": 868.69,
       "status21": "near",
-      "status50": "above",
+      "status50": "near",
+      "status200": "above"
+    },
+    "Energy": {
+      "price": 36131.9,
+      "changePct": -0.49,
+      "ema21": 36662.08,
+      "ema50": 36804.61,
+      "ema200": 37247.6,
+      "status21": "near",
+      "status50": "near",
+      "status200": "below"
+    },
+    "PSU Bank": {
+      "price": 9164.0,
+      "changePct": 0.01,
+      "ema21": 9418.07,
+      "ema50": 9139.85,
+      "ema200": 8705.43,
+      "status21": "below",
+      "status50": "near",
       "status200": "above"
     },
     "Infra": {
-      "price": 9322.8,
-      "changePct": -0.14,
-      "ema21": 9390.76,
-      "ema50": 9296.06,
-      "ema200": 9266.56,
+      "price": 9213.6,
+      "changePct": -0.6,
+      "ema21": 9364.59,
+      "ema50": 9291.81,
+      "ema200": 9266.05,
       "status21": "near",
       "status50": "near",
       "status200": "near"
@@ -117,33 +117,33 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3634.5,
-      "changePct": -1.18,
-      "ema21": 3734.93,
-      "ema50": 3865.05,
-      "ema200": 4210.22,
+      "price": 3603.5,
+      "changePct": -0.89,
+      "ema21": 3723.1,
+      "ema50": 3854.85,
+      "ema200": 4204.2,
       "status21": "below",
       "status50": "below",
       "status200": "below"
     },
     "Crude Oil": {
-      "price": 81.5,
-      "changePct": 0.31,
-      "ema21": 82.24,
-      "ema50": 85.91,
+      "price": 84.36,
+      "changePct": 2.95,
+      "ema21": 82.47,
+      "ema50": 85.86,
       "ema200": 84.73,
-      "status21": "near",
-      "status50": "below",
-      "status200": "below"
+      "status21": "above",
+      "status50": "near",
+      "status200": "near"
     }
   },
   "watchlist": [
     {
-      "price": 1246.0,
-      "changePct": 0.16,
-      "ema21": 1299.51,
-      "ema50": 1294.52,
-      "ema200": 1326.28,
+      "price": 1235.0,
+      "changePct": -0.04,
+      "ema21": 1288.35,
+      "ema50": 1289.96,
+      "ema200": 1324.48,
       "status21": "below",
       "status50": "below",
       "status200": "below",
@@ -155,12 +155,12 @@
       "alert": false
     },
     {
-      "price": 876.45,
-      "changePct": -0.12,
-      "ema21": 853.32,
-      "ema50": 811.25,
-      "ema200": 796.79,
-      "status21": "above",
+      "price": 864.7,
+      "changePct": -0.43,
+      "ema21": 855.6,
+      "ema50": 815.5,
+      "ema200": 798.17,
+      "status21": "near",
       "status50": "above",
       "status200": "above",
       "name": "HDFCBANK",
@@ -168,9 +168,9 @@
       "sector": "Banking",
       "setup": "21EMA",
       "notes": "",
-      "alert": false
+      "alert": true
     }
   ],
   "marketSignal": "GO",
-  "alertCount": 0
+  "alertCount": 1
 }
