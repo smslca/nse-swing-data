@@ -1,6 +1,6 @@
 {
-  "fetchedAt": "24 Dec 2026 17:24 UTC",
-  "fetchedAtIST": "24 Dec 2026 (IST \u2248 UTC+5:30)",
+  "fetchedAt": "25 Dec 2026 17:18 UTC",
+  "fetchedAtIST": "25 Dec 2026 (IST \u2248 UTC+5:30)",
   "indices": {
     "Nifty 50": {
       "price": 25280.4,
@@ -117,21 +117,21 @@
   },
   "commodities": {
     "Gold": {
-      "price": 3647.4,
-      "changePct": 0.8,
-      "ema21": 3707.87,
-      "ema50": 3837.95,
-      "ema200": 4195.59,
+      "price": 3646.7,
+      "changePct": 0.78,
+      "ema21": 3707.8,
+      "ema50": 3837.93,
+      "ema200": 4199.63,
       "status21": "near",
       "status50": "below",
       "status200": "below"
     },
     "Crude Oil": {
-      "price": 81.03,
-      "changePct": -0.32,
-      "ema21": 82.24,
+      "price": 80.93,
+      "changePct": -0.44,
+      "ema21": 82.23,
       "ema50": 85.5,
-      "ema200": 84.69,
+      "ema200": 84.56,
       "status21": "near",
       "status50": "below",
       "status200": "below"
